@@ -11,8 +11,8 @@
 customer-churn-analysis/
 |
 |--- data/
-|   |--- raw/
-|   |--- processed/
+|   |--- churn_clean.csv
+|   |--- WA_Fn_UseC_-Telco-Customer-Churn.csv
 |
 | --- notebooks/
 |   |--- churn_eda.ipynb
